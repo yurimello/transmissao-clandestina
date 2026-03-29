@@ -90,6 +90,7 @@ production:
     database: transmissoes_clandestinas_production
     username: <%= ENV["TRANSMISSOES_CLANDESTINAS_DATABASE_"] %>
     password: <%= ENV["TRANSMISSOES_CLANDESTINAS_DATABASE_PASSWORD"] %>
+    url: <%= ENV["DB_URL"] %>
   cache:
     <<: *primary_production
     database: transmissoes_clandestinas_production_cache
