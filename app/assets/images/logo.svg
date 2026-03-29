@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 40" fill="none">
+  <!-- Signal waves left -->
+  <path d="M7 22 Q3 17 7 12" stroke="white" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M10 21 Q7 17 10 13" stroke="white" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Signal waves right -->
+  <path d="M33 22 Q37 17 33 12" stroke="white" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M30 21 Q33 17 30 13" stroke="white" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Skull dome -->
+  <path d="M11 20 C11 8 29 8 29 20 L29 23 C29 25 27 25 27 25 L13 25 C13 25 11 25 11 23 Z" fill="white"/>
+
+  <!-- Eye sockets -->
+  <circle cx="16.5" cy="17.5" r="2.8" fill="#0d0d0d"/>
+  <circle cx="23.5" cy="17.5" r="2.8" fill="#0d0d0d"/>
+
+  <!-- Nose cavity -->
+  <path d="M19.5 21 L20 22.5 L20.5 21" stroke="#0d0d0d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Jaw / teeth -->
+  <rect x="13" y="25" width="14" height="2.5" rx="0.5" fill="white"/>
+  <rect x="15.5" y="25" width="2" height="2.5" fill="#0d0d0d"/>
+  <rect x="20" y="25" width="2" height="2.5" fill="#0d0d0d"/>
+  <rect x="24.5" y="25" width="2" height="2.5" fill="#0d0d0d"/>
+
+  <!-- Crossed antennas -->
+  <line x1="10" y1="29" x2="30" y2="38" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="29" x2="10" y2="38" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="10" cy="29" r="2" fill="white"/>
+  <circle cx="30" cy="29" r="2" fill="white"/>
+  <circle cx="10" cy="38" r="2" fill="white"/>
+  <circle cx="30" cy="38" r="2" fill="white"/>
+
+  <!-- Divider -->
+  <line x1="46" y1="8" x2="46" y2="35" stroke="white" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Text -->
+  <text x="56" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="white" letter-spacing="1.5">TRANSMISSÕES</text>
+  <text x="56" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" font-weight="400" fill="rgba(255,255,255,0.45)" letter-spacing="2.5">CLANDESTINAS</text>
+</svg>
